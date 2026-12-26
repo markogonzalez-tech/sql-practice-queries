@@ -1,52 +1,20 @@
 # SQL Practice Queries
 
-This repository contains a collection of SQL queries and mini projects created while learning MySQL and database management.
+MySQL queries I wrote while learning databases, from basic aggregations to subqueries over several tables.
 
-## Contents
-
-- Basic queries (SELECT, WHERE)
-- JOIN operations (INNER JOIN, multiple tables)
-- Subqueries
-- Aggregation functions (AVG, COUNT, MAX, MIN)
-- GROUP BY and ORDER BY
-- Mini project queries
-
-## What I learned
-
-- How to combine multiple tables using JOIN
-- How to filter and analyze data
-- How to use subqueries to solve complex problems
-- How to structure SQL queries properly
+All of them use the same company database: employees, salaries and departments. Table and column names are in Spanish (`empleados`, `salarios`, `departamentos`, `dpto_empresa`). The data itself is not included here.
 
 ## Files
 
-- `advanced_sql_queries.sql` → Advanced SQL queries
-- `mini_project_queries.sql` → Mini project with real-world style queries
+| File | What it practices |
+|------|-------------------|
+| `basic_queries.sql` | AVG, MAX and MIN, GROUP BY with HAVING, first subqueries and joins |
+| `advanced_sql_queries.sql` | Joins between several tables, subqueries, filters by date |
+| `mini_project_queries.sql` | A small employee analysis: salaries by department and top 5 |
+| `real_world_queries.sql` | Questions a company could ask, such as employees with no current department |
+| `complex_queries.sql` | Subqueries that depend on the outer query, COUNT DISTINCT |
+| `advanced_analysis.sql` | Repeated salaries and top 3 |
 
-## Technologies
+## Tools
 
-- MySQL
-- MySQL Workbench
-
-## Purpose
-
-The goal of this repository is to improve my SQL skills and practice database querying through real examples.
-
-## Future Improvements
-
-- Add more complex queries
-- Practice database design
-- Include real datasets
-
-## 📈 Progress
-
-- Basic SQL queries ✔
-- JOIN queries ✔
-- Subqueries ✔
-- Real-world queries ✔
-
-## Future Improvements
-
-- Improve code structure
-- Add more features
-- Practice advanced concepts
+MySQL and MySQL Workbench.
